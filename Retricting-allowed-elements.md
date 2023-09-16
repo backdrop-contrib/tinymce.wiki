@@ -41,4 +41,4 @@ Quick example for a restricted profile:
 
 Find more info about TinyMCE filtering options in [their documentation](https://www.tiny.cloud/docs/tinymce/6/content-filtering/#valid_elements).
 
-Additionally this example profile uses the default "link" plugin and restricts its settings to only URL and text, so it's, for example, appropriate for comments from anonymous.
+Additionally this example profile uses the default "link" plugin instead of "backdroplink" and restricts its settings to only URL and text, so it's, for example, appropriate for comments from anonymous.
