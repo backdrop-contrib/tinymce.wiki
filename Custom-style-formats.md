@@ -35,8 +35,8 @@ Quick example:
                 "format": "h3"
             },
             {
-                "title": "Heading 5",
-                "format": "h5"
+                "title": "Heading 4",
+                "format": "h4"
             },
             {
                 "title": "My custom",
