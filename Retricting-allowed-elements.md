@@ -35,7 +35,7 @@ Quick example for a restricted profile:
     }
 }
 ```
-**filter_allowed_html** is the setting for the Filter module – which tags will be allowed to get displayed after saving. These are the elements, that get merged to the "Limit allowed HTML tags" filter in the admin form on /admin/config/content/formats/FORMAT
+**filter_allowed_html** is the setting for the Filter module – which tags will be allowed to get displayed after saving. These are the elements, that get merged to the "Limit allowed HTML tags" filter in the admin form on /admin/config/content/formats/FORMAT (this acts as an allowlist for the *display*).
 
 **valid_elements** is the setting for TinyMCE, which tags to allow when editing. All other tags will get removed (not their text content), all attributes that are not explicitly set, will get stripped.
 
