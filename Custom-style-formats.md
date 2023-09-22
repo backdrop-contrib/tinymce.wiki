@@ -8,8 +8,8 @@ Quick example:
     "label": "Testing",
     "filter_allowed_html": "a,em,strong,cite,blockquote,ul,ol,li,h3,h4,h5,p,span",
     "tiny_options": {
-        "toolbar": "bold italic blockquote | styles | bullist numlist | backdroplink unlink | backdropimage code",
-        "plugins": "link backdroplink lists autoresize backdropimage code",
+        "toolbar": "bold italic blockquote | styles | bullist numlist | backdroplink backdropunlink | backdropimage code",
+        "plugins": "backdroplink lists autoresize backdropimage",
         "contextmenu": "backdropimage backdroplink",
         "formats": {
             "mycustom": {
