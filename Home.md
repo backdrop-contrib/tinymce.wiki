@@ -6,4 +6,6 @@ Select _Configuration group_ - _Editor profiles_ and the _Configuration name_ of
 
 By default this module ships with three variants: Default, Full and Small.
 
-Some settings are available via admin UI on /admin/config/content/formats/YOUR_TEXT_FORMAT.
+Some settings are available via admin UI on admin/config/content/formats/YOUR_TEXT_FORMAT.
+
+New profiles can get created on admin/config/content/tinymce-builder (Configuration / Content authoring / TinyMCE profile builder).
