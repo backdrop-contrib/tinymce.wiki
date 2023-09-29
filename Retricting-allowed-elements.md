@@ -1,4 +1,12 @@
-Quick example for a restricted profile:
+Below is a quick example for a restricted profile.
+
+**filter_allowed_html** is the setting for the Filter module – which tags will be allowed to get displayed after saving. These are the elements, that get merged to the "Limit allowed HTML tags" filter in the admin form on /admin/config/content/formats/FORMAT (this acts as an allowlist for the *display*).
+
+**valid_elements** is the setting for TinyMCE, which tags to allow when editing (default: not set). All other tags will get removed (not their text content), all attributes that are not explicitly set, will get stripped.
+
+Additionally this example profile uses the default "link" plugin instead of "backdroplink" and restricts its settings to only URL and text, so it's, for example, appropriate for comments from anonymous.
+
+Find more info about TinyMCE filtering options in [their documentation](https://www.tiny.cloud/docs/tinymce/6/content-filtering/#valid_elements).
 
 ```json
 
@@ -35,10 +43,3 @@ Quick example for a restricted profile:
     }
 }
 ```
-**filter_allowed_html** is the setting for the Filter module – which tags will be allowed to get displayed after saving. These are the elements, that get merged to the "Limit allowed HTML tags" filter in the admin form on /admin/config/content/formats/FORMAT (this acts as an allowlist for the *display*).
-
-**valid_elements** is the setting for TinyMCE, which tags to allow when editing (default: not set). All other tags will get removed (not their text content), all attributes that are not explicitly set, will get stripped.
-
-Find more info about TinyMCE filtering options in [their documentation](https://www.tiny.cloud/docs/tinymce/6/content-filtering/#valid_elements).
-
-Additionally this example profile uses the default "link" plugin instead of "backdroplink" and restricts its settings to only URL and text, so it's, for example, appropriate for comments from anonymous.
