@@ -1,5 +1,7 @@
 TinyMCE module documentation, work in progress...
 
+TinyMCE is a rich-text editor that allows users to create formatted content within a user-friendly interface.
+
 **Why use TinyMCE instead of CKEditor 5**
 
 CKEditor 5’s biggest strength is collaboration and complete customization of the editor. With features like Track Changes and Real-time Collaboration, it’s a great choice for situations where you want to offer multi-user document editing experiences similar to Google Docs.
@@ -10,6 +12,8 @@ For more details see https://www.tiny.cloud/tinymce-vs-ckeditor/
 
 
 **Profiles**
+
+A profile is a predefined template of available editing options and buttons.
 
 Most settings ship with profiles. These profiles are JSON files, exportable with the Configuration manager on /admin/config/development/configuration/single/export.
 
