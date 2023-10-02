@@ -3,7 +3,7 @@ TinyMCE module documentation, work in progress...
 
 **Editor profiles**
 
-A profile is a predefined template of available editing options and buttons.
+A profile is a defined template of available editing options and buttons.
 
 Most settings ship with profiles. These profiles are JSON files, exportable with the Configuration manager on /admin/config/development/configuration/single/export.
 
