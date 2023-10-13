@@ -1,7 +1,7 @@
 TinyMCE module documentation, work in progress...
 
 
-**Editor profiles**
+## Editor profiles
 
 A profile is a defined template of available editing options and buttons.
 
@@ -18,3 +18,13 @@ Some settings are available via the admin UI on admin/config/content/formats/ an
 New profiles can get created on admin/config/content/tinymce-builder (Configuration / Content authoring / TinyMCE profile builder).
 
 ![Profile builder form](https://github.com/backdrop-contrib/tinymce/assets/842066/08175b94-9643-49b0-b5c8-e0d724959688)
+
+## Why does this module separate format settings and editor profile?
+
+TinyMCE provides _lots_ of options to control its appearance and behavior. Way too many to get handled in a settings form.
+
+Reducing the settings available on admin/config/content/formats/FORMAT to only profile, skin and content CSS helps to not overwhelm admins with too many (possibly irrelevant) options. Not everyone want's to dive into the details, and the format settings form already has many things to keep an eye on.
+
+Reducing the settings available on admin/config/content/tinymce-builder to only menubar (on/off), autoresize (on/off) and toolbar buttons provides enough flexibility to customize according to the most common use-cases. Still without overwhelming with options.
+
+For admins, who really want to adjust all the details, the JSON file provides full control.
