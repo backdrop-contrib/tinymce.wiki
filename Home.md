@@ -1,5 +1,6 @@
 TinyMCE module documentation, work in progress...
 
+![Format settings section](https://github.com/backdrop-contrib/tinymce/assets/842066/57c1986e-4bfe-4028-a70c-c4d48a60151a)
 
 ## Editor profiles
 
