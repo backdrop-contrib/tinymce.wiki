@@ -14,7 +14,7 @@ By default this module ships with three profile variants: Default, Full and Smal
 
 ![All three profiles for comparison](https://github.com/backdrop-contrib/tinymce/assets/842066/f4d31e91-9f6a-44ca-932f-cecff808b2e5)
 
-New profiles can get created on admin/config/content/tinymce-builder (Configuration / Content authoring / TinyMCE profile builder).
+New profiles can get created on admin/config/content/tinymce-builder (Configuration / Content authoring / TinyMCE profiles).
 
 ![Profile builder form](https://github.com/backdrop-contrib/tinymce/assets/842066/08175b94-9643-49b0-b5c8-e0d724959688)
 
@@ -24,6 +24,7 @@ TinyMCE provides _lots_ of options to control its appearance and behavior. Way t
 
 Reducing the settings available on admin/config/content/formats/FORMAT to only profile, skin and content CSS helps to not overwhelm admins with too many (possibly irrelevant) options. Not everyone want's to dive into the details, and the format settings form already has many things to keep an eye on.
 
-Reducing the settings available on admin/config/content/tinymce-builder to only menubar (on/off), autoresize (on/off) and toolbar buttons provides enough flexibility to customize according to the most common use-cases. Still without overwhelming with options.
+Reducing the settings available in the builder to only menubar (on/off), autoresize (on/off) and toolbar buttons provides enough flexibility to customize according to the most common use-cases. Still without overwhelming with options.
 
 For admins, who really want to adjust all the details, the JSON file provides full control.
+However, if you customized your profile in code, it's not recommended to use the admin form on admin/config/content/tinymce-builder/YOURPROFILE/edit, as it might override or drop some adaptions.
