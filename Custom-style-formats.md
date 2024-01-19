@@ -1,3 +1,7 @@
+Currently, there's no admin UI for adding custom styles, yet. Custom styles are CSS classes applied to HTML tags, not to get confused with snippets, which are supposed to be more complex – there's a plugin for snippets.
+
+In order to add custom styles (formats), you'd have to edit JSON.
+
 Quick example:
 
 ```json
