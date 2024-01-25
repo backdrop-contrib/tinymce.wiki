@@ -59,9 +59,9 @@ Quick example:
 }
 ```
 
-In **formats** you define your custom block or inline formats and which classes TinyMCE should apply. Also see [formats in TinyMCE docs](https://www.tiny.cloud/docs/tinymce/latest/content-formatting/#formats).
+In **formats** you define your custom block or inline formats and which classes TinyMCE should apply. Classes should be separated by spaces. Also see [formats in TinyMCE docs](https://www.tiny.cloud/docs/tinymce/latest/content-formatting/#formats).
 
-In **style_formats** you define the elements to display in the **styles** dropdown (see toolbar settings). There you can set the order of elements and define the title to display your custom formats.
+In **style_formats** you define the elements to display in the **styles** dropdown (see toolbar settings). There you can set the order of elements and define the title to display your custom formats. Also see [style_formats in TinyMCE docs](https://www.tiny.cloud/docs/tinymce/latest/user-formatting-options/#style_formats).
 
 The actual styles should go to a CSS file (in your theme), and that could get added to the "Content CSS files" admin setting on /admin/config/content/formats/FORMAT.
 
