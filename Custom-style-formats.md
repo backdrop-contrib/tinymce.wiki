@@ -59,7 +59,7 @@ Quick example:
 }
 ```
 
-In **formats** you define your custom block or inline formats and which classes TinyMCE should apply.
+In **formats** you define your custom block or inline formats and which classes TinyMCE should apply. Also see [formats in TinyMCE docs](https://www.tiny.cloud/docs/tinymce/latest/content-formatting/#formats).
 
 In **style_formats** you define the elements to display in the **styles** dropdown (see toolbar settings). There you can set the order of elements and define the title to display your custom formats.
 
@@ -78,3 +78,4 @@ span.x-large {
   font-size: 2rem;
 }
 ```
+
