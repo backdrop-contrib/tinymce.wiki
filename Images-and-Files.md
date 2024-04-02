@@ -22,7 +22,7 @@ If you have enabled the image browser and image uploading, you will have both op
 
 ## File Upload
 
-_(Someone, please provide information on what this setting does.)_
+Allow to upload files and link to them via the "Insert link" dialog.
 
 ![image](https://github.com/backdrop-contrib/tinymce/assets/3144571/414ba416-dd6e-496c-82ab-80845a510b6b)
 
