@@ -6,7 +6,7 @@ Below is a quick example for a restricted profile.
 
 Additionally this example profile uses the default "link" plugin instead of "backdroplink" and restricts its settings to only URL and text, so it's, for example, appropriate for comments from anonymous.
 
-Find more info about TinyMCE filtering options in [their documentation](https://www.tiny.cloud/docs/tinymce/6/content-filtering/#valid_elements).
+Find more info about TinyMCE filtering options in [their documentation](https://www.tiny.cloud/docs/tinymce/latest/content-filtering/#valid_elements).
 
 ```json
 
