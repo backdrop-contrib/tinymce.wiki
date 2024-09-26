@@ -109,6 +109,7 @@ Note that the CSS file is attached to all pages via info file.
  * Implements hook_tinymce_options_alter().
  */
 function tinycustom_tinymce_options_alter(array &$options, $format) {
+  // For this format we set custom styles dropdown content.
   if ($format->format == 'filtered_tinymce') {
     // Add CSS file to editor content.
     $module_url = base_path() . backdrop_get_path('module', 'tinycustom');
