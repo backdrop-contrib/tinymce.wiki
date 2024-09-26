@@ -174,3 +174,5 @@ a.specials.custom-huge-button {
 The result looks like this:
 
 ![screenshot of the expanded dropdown list](https://github.com/user-attachments/assets/d1b7fc96-0466-48cd-8bcc-8d351fa65708)
+
+Note that the styles are partly applied to the item label in the dropdown.
