@@ -167,3 +167,6 @@ a.specials.custom-huge-button {
   border-radius: 7px;
 }
 ```
+The result looks like this:
+
+![screenshot of the expanded dropdown list](https://github.com/user-attachments/assets/d1b7fc96-0466-48cd-8bcc-8d351fa65708)
