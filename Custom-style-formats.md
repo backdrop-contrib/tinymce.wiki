@@ -111,7 +111,8 @@ Note that the CSS file is attached to all pages via info file.
 function tinycustom_tinymce_options_alter(array &$options, $format) {
   // For this format we set custom styles dropdown content.
   if ($format->format == 'filtered_tinymce') {
-    // Add CSS file to editor content.
+    // Add CSS file to editor content. The editor loads in its own iframe.
+    // Option `content_css` defines the styles to apply to its content.
     $module_url = base_path() . backdrop_get_path('module', 'tinycustom');
     $options['tiny_options']['content_css'][] = $module_url . '/css/tinymce-custom.css';
 
