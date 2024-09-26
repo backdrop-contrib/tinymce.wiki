@@ -84,7 +84,7 @@ span.x-large {
 You need a custom module for that, in our example the module name is "tinycustom".
 It consists of 3 files: tinycustom.info, tinycustom.module and in a subdirectory css/tinymce-custom.css
 
-Content of tinycustom.info:
+**Content of tinycustom.info:**
 ```
 type = module
 name = TinyMCE Custom
@@ -95,8 +95,8 @@ stylesheets[all][] = css/tinymce-custom.css
 ```
 Note that the CSS file is attached to all pages via info file.
 
-Content of tinycustom.module:
-```
+**Content of tinycustom.module**:
+```php
 <?php
 /**
  * @file
@@ -149,8 +149,8 @@ function tinycustom_tinymce_options_alter(array &$options, $format) {
 }
 ```
 
-And finally css/tinymce-custom.css:
-```
+**And finally css/tinymce-custom.css:**
+```css
 .large-text {
   font-size: x-large;
 }
