@@ -14,7 +14,7 @@ Assuming, you have a custom theme, that ships with your styles, these are the st
 The fourth step will do two things: it'll apply the styles to the editor content AND it will cause TinyMCE to parse the file and automatically add these styles to the dropdown.
 
 An example styles content looks like this:
-<details><summary>Click to expand code sample</summary>
+<details><summary>Click to expand CSS code sample</summary>
 
 ```css
 p.grey-background {
@@ -46,11 +46,14 @@ span.red-text {
 
 Which results in a dropdown like this:
 
+![tinymce-styles-dropdown-custom-items](https://github.com/user-attachments/assets/b530ba9b-b3cd-4134-9abd-1eebfe826f49)
 
 
 ## The quick and dirty approach: adapt the JSON config of your custom profile
 
 Quick example:
+
+<details><summary>Click to expand JSON code sample</summary>
 
 ```json
 
@@ -106,6 +109,7 @@ Quick example:
     }
 }
 ```
+</details>
 
 In **formats** you define your custom block or inline formats and which classes TinyMCE should apply. Classes should be separated by spaces. Also see [formats in TinyMCE docs](https://www.tiny.cloud/docs/tinymce/latest/content-formatting/#formats).
 
