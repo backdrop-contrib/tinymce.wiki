@@ -26,7 +26,7 @@ Reducing the settings available on admin/config/content/formats/FORMAT to only p
 
 Reducing the settings available in the builder to only menubar (on/off), autoresize (on/off) and toolbar buttons provides enough flexibility to customize according to the most common use-cases. Still without overwhelming with options.
 
-## Customization beyond builder
+## Customization beyond profile builder
 
 For admins, who really want to adjust all the details, the JSON profile file provides full control.
 However, if you customized your profile in code, it's not recommended to use the admin form on admin/config/content/tinymce-builder/YOURPROFILE/edit, as it might override or drop some adaptions.
