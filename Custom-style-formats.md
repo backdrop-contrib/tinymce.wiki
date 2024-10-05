@@ -1,5 +1,13 @@
 Custom styles are CSS classes applied to HTML tags, not to get confused with snippets, which are supposed to be more complex – there's a plugin for snippets.
 
+In Backdrop's TinyMCE integration, there are three ways to add custom styles to the styles dropdown.
+
+1. CSS file tinymce-styles-dropdown.css
+2. JSON code adaption of a custom editor profile
+3. hook_tinymce_options_alter()
+
+All have their pro and cons. Which one works best for you may depend on what you're trying to achieve. But the first one is the most convenient one, if you have a custom theme, anyway.
+
 ## The convenient (low code) approach: a CSS file with file name tinymce-styles-dropdown.css
 
 **Available as of version [1.x-1.4.0](https://github.com/backdrop-contrib/tinymce/releases/tag/1.x-1.4.0)**
@@ -14,7 +22,7 @@ Assuming, you have a custom theme, that ships with your styles, these are the st
 The fourth step will do two things: it'll apply the styles to the editor content AND it will cause TinyMCE to parse the file and automatically add these styles to the dropdown.
 
 An example styles content looks like this:
-<details><summary>Click to expand CSS code sample</summary>
+<details><summary>Click to expand **CSS code sample**</summary>
 
 ```css
 p.grey-background {
