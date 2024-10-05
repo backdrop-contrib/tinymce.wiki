@@ -235,4 +235,6 @@ The result looks like this:
 
 ![screenshot of the expanded dropdown list](https://github.com/user-attachments/assets/d1b7fc96-0466-48cd-8bcc-8d351fa65708)
 
-Note that the styles are partly applied to the item label in the dropdown.
+Note that the styles are applied to the item label in the dropdown - as a nice preview.
+
+Also note that hook_tinymce_options_alter() can do *a lot* more than just adding styles. :wink: 
