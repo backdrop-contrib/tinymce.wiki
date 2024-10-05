@@ -56,6 +56,7 @@ Which results in a dropdown like this:
 
 ![tinymce-styles-dropdown-custom-items](https://github.com/user-attachments/assets/b530ba9b-b3cd-4134-9abd-1eebfe826f49)
 
+Additional benefit of this approach: any changes in the CSS file will automatically update the dropdown. There's only one place to consider, when you need to update custom styles.
 
 ## The quick and dirty approach: adapt the JSON config of your custom profile
 
