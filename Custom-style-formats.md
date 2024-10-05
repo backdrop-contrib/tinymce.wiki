@@ -14,15 +14,15 @@ All have their pro and cons. Which one works best for you may depend on what you
 
 Assuming, you have a custom theme, that ships with your styles, these are the steps:
 
-1. Add a CSS file to your theme, that only contains styles relevant for the styles dropdown
-2. Its filename has to be tinymce-styles-dropdown.css, the path to it doesn't matter
+1. Add a CSS file to your theme, that only contains styles relevant for the styles dropdown (see blow code example)
+2. Its filename has to be `tinymce-styles-dropdown.css`, the path to it doesn't matter
 3. Apply styles to display by adding `stylesheets[all][] = css/tinymce-styles-dropdown.css` to your theme's info file - as you'd normally do
 4. Additionally add `tinymce_content_css[] = css/tinymce-styles-dropdown.css` to your theme's info file
 
 The fourth step will do two things: it'll apply the styles to the editor content AND it will cause TinyMCE to parse the file and automatically add these styles to the dropdown.
 
 An example styles content looks like this:
-<details><summary>Click to expand **CSS code sample**</summary>
+<details><summary>Click to expand CSS code sample</summary>
 
 ```css
 p.grey-background {
