@@ -28,7 +28,7 @@ Reducing the settings available in the builder to only menubar (on/off), autores
 
 ## Customization beyond builder
 
-For admins, who really want to adjust all the details, the JSON file provides full control.
+For admins, who really want to adjust all the details, the JSON profile file provides full control.
 However, if you customized your profile in code, it's not recommended to use the admin form on admin/config/content/tinymce-builder/YOURPROFILE/edit, as it might override or drop some adaptions.
 
-For coders there's hook_tinymce_options_alter(), which gives full control over every aspect, loaded plugins, appearance, behavior... To use any of the hundreds of available TinyMCE library options to make your editor a perfect fit for every possible use case.
+For PHP coders there's hook_tinymce_options_alter(), which gives full control over every aspect, loaded plugins, appearance, behavior... To use any of the hundreds of available TinyMCE library options to make your editor a perfect fit for every possible use case.
