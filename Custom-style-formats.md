@@ -139,7 +139,7 @@ span.x-large {
   font-size: 2rem;
 }
 ```
-While this approach may appear a bit hacky, it's save to do so. The profile builder won't touch the `formats` or `style_formats` options.
+While this approach may appear a bit hacky, it's safe to do so. The profile builder won't touch the `formats` or `style_formats` options.
 However, having a backup of your JSON profile is recommended.
 
 ## The sophisticated approach: hook_tinymce_options_alter()
