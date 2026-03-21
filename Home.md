@@ -31,6 +31,11 @@ Reducing the settings available in the builder to only menubar (on/off), autores
 ## Customization beyond profile builder
 
 For admins, who really want to adjust all the details, the JSON profile file provides full control.
+
+For example, if you want to enable the toolbar_sticky option, you would edit the relevant json config file and add this:
+
+<img width="369" height="153" alt="sticky toolbar" src="https://github.com/user-attachments/assets/bf26cfd0-d319-43f7-bdc3-7415cfb8084b" />
+
 However, if you customized your profile in code, it's not recommended to use the admin form on admin/config/content/tinymce-builder/YOURPROFILE/edit, as it might override or drop some adaptions.
 
 For PHP coders there's hook_tinymce_options_alter(), which gives full control over every aspect, loaded plugins, appearance, behavior... To use any of the hundreds of available TinyMCE library options to make your editor a perfect fit for every possible use case.
